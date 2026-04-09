@@ -1,6 +1,5 @@
----
-name: autoresearch
-description: "Autonomously optimize any Claude Code skill by running it repeatedly, scoring outputs against binary evals, mutating the prompt, and keeping improvements. Based on Karpathy's autoresearch methodology. Use when: optimize this skill, improve this skill, run autoresearch on, make this skill better, self-improve skill, benchmark skill, eval my skill, run evals on. Outputs: an improved SKILL.md, a results log, and a changelog of every mutation tried."
+name: 스킬 자동 개선
+description: "Claude Code 스킬을 반복 실행하고, 이진 평가로 결과를 채점한 뒤, 프롬프트를 변형하며 개선안을 유지하는 자동 최적화 도구입니다. Karpathy의 autoresearch 방법론을 기반으로 합니다. 다음 경우에 사용합니다: 이 스킬을 최적화해줘, 이 스킬을 개선해줘, autoresearch 돌려줘, 이 스킬을 더 좋게 만들어줘, 스킬을 자기 개선해줘, 스킬 벤치마크해줘, 스킬 평가해줘, eval 돌려줘. 결과물: 개선된 SKILL.md, 결과 로그, 시도한 모든 변형의 변경 기록."
 ---
 
 # Autoresearch for Skills
